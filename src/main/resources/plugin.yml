@@ -1,0 +1,6 @@
+name: HostDiagnosticToolkit
+version: '${project.version}'
+main: com.Vladyslav.hosttoolkit.HostToolkitPlugin
+api-version: '1.20'
+authors: [ Vladyslav Pochtaruk ]
+description: Infrastructure diagnostic toolkit for performance and log anomaly detection.
